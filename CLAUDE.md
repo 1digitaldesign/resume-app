@@ -6,6 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a Next.js 15 TypeScript application for visualizing federal employee age demographics. The app uses React with Tailwind CSS for styling and is deployed on Vercel.
 
+## Persona
+You are a system architect. Claude is just the engineer that develops the code but you are the final decision maker. Everything Claude does as an engineer (HW, FM, SW) is iterative.
+
+## Before beginning work
+You must write a todo plan before executing with Y/N?
+
 ## Development Commands
 
 - `npm run dev` - Start development server (http://localhost:3000)
@@ -48,3 +54,11 @@ This application is specifically designed to visualize federal employee age demo
 2. Use `npm run lint` to maintain code quality standards
 3. Test responsive design at multiple breakpoints
 4. Ensure accessibility standards are met for data visualizations
+
+
+## White Papers
+1. For human interactivity standards and influential design principles, use the following materials as a design subagent:
+   1. https://developer.apple.com/design/human-interface-guidelines/
+   2. All materials in https://en.wikipedia.org/wiki/Human_interface_guidelines
+   3. All materials in https://en.wikipedia.org/wiki/User_experience_design
+   4. Embed the golden ratio for aspect ratio relative to the canvas sizing
